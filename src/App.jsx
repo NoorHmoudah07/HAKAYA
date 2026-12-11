@@ -1,38 +1,17 @@
-import { useState } from "react";
-import StoriesOfTheLand from "./Duha/StoriesOfTheLand.jsx";
-import SoundsOfPalestine from "./Duha/SoundsOfPalestine.jsx";
-import OliveTreeLegacy from "./Duha/OliveTreeLegacy.jsx";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./Noor/Home.jsx";
+import OurStory from "./Noor/OurStory.jsx";
+import ExplorePalestine from "./Noor/ExplorePalestine.jsx";
 
 function App() {
-  const [activePage, setActivePage] = useState("stories");
-
   return (
-    <div>
-      <nav className="bg-[#1B3B2B] text-[#FAF7F2] p-4 flex justify-center gap-4">
-        <button
-          onClick={() => setActivePage("stories")}
-          className="px-4 py-2 rounded-lg bg-[#8C6D46] hover:opacity-90"
-        >
-          Stories of the Land
-        </button>
-        <button
-          onClick={() => setActivePage("sounds")}
-          className="px-4 py-2 rounded-lg bg-[#8C6D46] hover:opacity-90"
-        >
-          Sounds of Palestine
-        </button>
-        <button
-          onClick={() => setActivePage("olive")}
-          className="px-4 py-2 rounded-lg bg-[#8C6D46] hover:opacity-90"
-        >
-          Olive Tree Legacy
-        </button>
-      </nav>
-
-      {activePage === "stories" && <StoriesOfTheLand />}
-      {activePage === "sounds" && <SoundsOfPalestine />}
-      {activePage === "olive" && <OliveTreeLegacy />}
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/our-story" element={<OurStory />} />
+        <Route path="/explore-palestine" element={<ExplorePalestine />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
