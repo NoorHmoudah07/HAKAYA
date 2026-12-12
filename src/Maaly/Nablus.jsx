@@ -1,8 +1,11 @@
-function Nablus() {
+import CityPage from './components/CityPage'
+
+function Nablus({ onNavigate }) {
     return (
-        <div>
-            <h1>Nablus</h1>
-        </div>
+        <CityPage
+            cityId="nablus"
+            onNavigate={onNavigate}
+        />
     )
 }
 
