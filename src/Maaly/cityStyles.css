@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.maaly-city {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+.maaly-city h1,
+.maaly-city h2,
+.maaly-city h3,
+.maaly-city .font-serif {
+    font-family: 'EB Garamond', Georgia, serif;
+}
+
+.maaly-city button {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}

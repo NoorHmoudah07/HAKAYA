@@ -1,8 +1,11 @@
-function Coastal() {
+import CityPage from './components/CityPage'
+
+function Coastal({ onNavigate }) {
     return (
-        <div>
-            <h1>Coastal Cities</h1>
-        </div>
+        <CityPage
+            cityId="coastal-cities"
+            onNavigate={onNavigate}
+        />
     )
 }
 

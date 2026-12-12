@@ -1,8 +1,11 @@
-function Jerusalem() {
+import CityPage from './components/CityPage'
+
+function Jerusalem({ onNavigate }) {
     return (
-        <div>
-            <h1>Jerusalem</h1>
-        </div>
+        <CityPage
+            cityId="jerusalem"
+            onNavigate={onNavigate}
+        />
     )
 }
 
