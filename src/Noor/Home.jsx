@@ -107,53 +107,7 @@ function Home() {
           </div>
         </section>
       )}
-
-      {/* 2. قسم المقدمة (Why HAKAYA Exists) */}
-      {intro && (
-        <section className="max-w-7xl mx-auto px-6 md:px-12 pt-20 pb-12 border-b border-[#E5DEC9]">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <div className="max-w-2xl">
-              <span className="text-xs tracking-widest uppercase text-[#6B705C] font-semibold">
-                ❖ {intro.badge}
-              </span>
-              <h2 className="font-serif text-3xl md:text-5xl text-[#1B3022] mt-2">
-                {intro.titleEn} /{" "}
-                <span className="font-sans">{intro.titleAr}</span>
-              </h2>
-              <p className="text-[#4A5043] mt-4 text-base md:text-lg leading-relaxed">
-                {intro.description}
-              </p>
-            </div>
-
-            <div className="text-xs tracking-widest text-[#6B705C] font-mono">
-              {intro.folio}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 3. البطاقات الثلاث (Three Pillars) */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {pillars.map(function (pillar) {
-            return (
-              <PillarCard
-                key={pillar.id}
-                number={pillar.number}
-                subtitleEn={pillar.subtitleEn}
-                subtitleAr={pillar.subtitleAr}
-                titleEn={pillar.titleEn}
-                titleAr={pillar.titleAr}
-                description={pillar.description}
-                linkText={pillar.linkText}
-                linkUrl={pillar.linkUrl}
-              />
-            );
-          })}
-        </div>
-      </section>
-    </div>
+</div>
   );
 }
-
 export default Home;
