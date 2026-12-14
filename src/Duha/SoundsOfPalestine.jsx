@@ -1,25 +1,9 @@
-import { useState, useEffect } from "react";
+import useFetch from "./useFetch.js";
 import StoryCard from "./StoryCard.jsx";
 
 function SoundsOfPalestine() {
-  const [cards, setCards] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    async function fetchSounds() {
-      try {
-        const response = await fetch("https://6b19855e024dcaf4a4c2595b.mockapi.io/duha_cards?page_id=2");
-        const data = await response.json();
-        setCards(data);
-      } catch (error) {
-        console.log("Error fetching data:", error);
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    fetchSounds();
-  }, []);
+  const url = "https://" + "6b19855e024dcaf4a4c2595b.mockapi.io/duha_cards?page_id=2";
+  const { data: cards, loading } = useFetch(url);
 
   return (
     <div className="min-h-screen bg-[#FAF7F2] py-12 px-6">
